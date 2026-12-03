@@ -26,6 +26,6 @@ Python (pandas, LightGBM, SHAP, econometrics), SQL, Power BI, Jupyter, Git
 
 ## Looking for
 
-Research analyst and data roles in transport decarbonisation (UK and Europe), and internships in 2027.
+Research analyst and data roles in transport decarbonisation (UK, Europe, and East Asia).
 
 📍 Daejeon, South Korea (previously Liverpool, UK) LinkedIn: [[mahendraalfathfirdaus](https://www.linkedin.com/in/mahendraalfathfirdaus/)]
